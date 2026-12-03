@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ÇORLU AY PETSHOP</title>
+  </head>
+  <body>
+  
+   <header class="ustMenu">
+    <a href="#anasayfa" class="logoAlani">
+      <img src="src/assets/logo.png" alt="Çorlu Ay PETSHOP logo">
+      <span>ÇORLU AY PETSHOP</span>
+    </a>
+
+    <nav class="linkler">
+      <a href="#anasayfa">Ana Sayfa</a>
+            <a href="#vitrin">Canlı Dostlarımız</a>
+            <a href="#dalisAlani">Akvaryum & Ekipmanlar</a>
+            <a href="#mamalar">Kedi & Köpek Mamaları</a>
+            <a href="#toptan">Toptan & Perakende Satış</a>
+            <a href="#iletisim">İletişim</a>
+    </nav>
+
+    <a href="https://wa.me/905385270522" target="_blank" rel="noopener noreferrer" class="menuButon">
+            📞 0538 527 05 22
+        </a>
+   </header>
+
+   <!-- Hero -->
+    <section id="anasayfa" class="hero">
+        <div class="heroSol">
+            <span class="rozet">🐾 Çorlu'nun Toptan & Perakende Pet Shop'u</span>
+            <h1>Minik Dostlarınız İçin <span>Her Şey Tek Çatıda</span></h1>
+            <p>
+                Tavşanlar, hamsterlar, muhabbet kuşları, akvaryum balıkları, seçkin kedi & köpek mamaları ve oyuncakları, giysileriyle Çorlu'da perakende ve toptan biçimde hizmetinizdeyiz.
+            </p>
+            <div class="heroAksiyon">
+                <a href="#vitrin" class="btnAna">Reyonları İncele</a>
+                <a href="https://wa.me/905385270522?text=Merhaba%2C%20%C3%87orlu%20Ay%20Petshop%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="btnIkincil">
+                    💬 WhatsApp'tan Sor
+                </a>
+            </div>
+        </div>
+
+        <div class="heroSag">
+            <div class="bentoKart"><span>🐱🐶</span><strong>Kedi & Köpek Mamaları</strong><small>Royal Canin, Felicia, Reflex</small></div>
+            <div class="bentoKart"><span>🐠</span><strong>Akvaryum & Ekipmanlar</strong><small>Canlı Balık, Bitki & Filtre</small></div>
+            <div class="bentoKart"><span>🐇🐦</span><strong>Canlı Dostlarımız</strong><small>Tavşan, Hamster & Kuşlar</small></div>
+            <div class="bentoKart vurgu"><span>📦</span><strong>Toptan & Perakende</strong><small>Koli & Çuval Avantajı</small></div>
+        </div>
+    </section>
+
+    <section id="vitrin" class="vitrinAlani">
+      <div class="bolumBaslik">
+        <span class="rozet">🛍️ Mağaza Reyonlarımız</span>
+        <h2>Tüm ürünler ve <span>Canlı dostlarımız</span></h2>
+        <p>Kategori seçtikçe tema ve animasyonlar değişir; fotoğraflara tıklayarak büyütebilirsiniz.</p>
+      </div>
+
+      <div class="filtreCubugu" id="filtreCubugu">
+        <button class="filtreBtn aktif" data-kategori="tumu">Tümü (35)</button>
+            <button class="filtreBtn" data-kategori="mama">Kedi & Köpek Mamaları (8)</button>
+            <button class="filtreBtn" data-kategori="akvaryum">Akvaryum & Balıklar & Ekipmanlar (8)</button>
+            <button class="filtreBtn" data-kategori="canli">Canlı Dostlarımız (7)</button>
+            <button class="filtreBtn" data-kategori="toptan">Toptan & Perakende (12)</button>
+      </div>
+
+      <div class="vitrinGrid" id="vitrinGrid"></div>
+    </section>
+
+    <section id="dalisAlani" class="dalisAlani">
+        <div class="dalisKapsayici" id="dalisKapsayici">
+            <div class="dalisYuzey">
+                <span class="dalisEtiket">🌊 Aşağı Kaydır ve Akvaryuma Dal</span>
+                <h2>Su Yüzeyinden <span>Doğal Yuvaya</span></h2>
+            </div>
+
+            <div class="dalisBaloncuklar" id="dalisBaloncuklar">
+                <span></span><span></span><span></span><span></span><span></span>
+            </div>
+
+            <!-- Yüzen SVG Balıklar -->
+            <div class="dalisBalik balik1" id="dalisBalik1">🐠</div>
+            <div class="dalisBalik balik2" id="dalisBalik2">🐟</div>
+
+            <!-- Dip Yuva Kartı -->
+            <div class="dalisYuva" id="dalisYuva">
+                <h3>🪸 Canlı Akvaryum & Ekipman Kurulumu</h3>
+                <p>
+                    Melek, ciklet, japon, transgenik tetra balıkları, canlı bitkiler, mangrow kökleri ve Sobo filtre sistemleri ile hayalinizdeki akvaryumu birlikte kuralım.
+                </p>
+                <a href="https://wa.me/905385270522?text=Merhaba%2C%20akvaryum%20kurulumu%20ve%20bal%C4%B1klar%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="btnAna">
+                    Akvaryum Danışmanlığı Al →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Toptan Satış Bandı -->
+    <section id="toptan" class="toptanBand">
+        <div class="toptanIcerik">
+            <h2>📦 Toptan Alımlarda Özel Fiyatlar</h2>
+            <p>Çuval mama, koli yaş mama, kedi kumu paletleri ve akvaryum ekipmanlarında toptan fiyat teklifi için doğrudan ulaşın.</p>
+        </div>
+        <a href="https://wa.me/905385270522?text=Merhaba%2C%20toptan%20fiyat%20teklifi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="btnBeyaz">
+            Toptan Teklif Al →
+        </a>
+    </section>
+
+    <!-- İletişim & Harita -->
+    <section id="iletisim" class="iletisimAlani">
+        <div class="bolumBaslik">
+            <span class="rozet">📍 Çorlu / Tekirdağ</span>
+            <h2>Mağazamıza <span>Bekleriz</span></h2>
+            <p>Telefon & WhatsApp: <strong>0538 527 05 22</strong></p>
+        </div>
+        <div class="haritaKutu">
+            <!-- Google Haritalar'dan alacağın <iframe> kodunu buraya yapıştır -->
+            <div class="haritaYerTutucu">Google Harita Konumu (Paylaş → Haritayı Yerleştir iframe kodunu buraya ekle)</div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightboxKapat" id="lightboxKapat">&times;</span>
+        <img id="lightboxImg" src="" alt="" />
+        <p id="lightboxBaslik"></p>
+    </div>
+
+    <!-- AI Tavşan Sohbet Botu -->
+    <div class="aiSohbetPenceresi" id="aiSohbetPenceresi">
+        <div class="aiBaslik">
+            <div>
+                <strong>🐰 Çorlu Ay Petshop Asistan</strong>
+                <small>Çevrimiçi • Akıllı Pet Rehberi</small>
+            </div>
+            <button id="aiKapat" aria-label="Kapat">&times;</button>
+        </div>
+        <div class="aiMesajlar" id="aiMesajlar">
+            <div class="aiMesaj bot">
+                Merhaba! Ben Çorlu Ay Petshop asistanıyım. 🐾 Mama, akvaryum, tavşan/kuş bakımı veya toptan fiyatlar hakkında sorabilirsin!
+            </div>
+        </div>
+        <div class="aiHizliSorular" id="aiHizliSorular">
+            <button data-soru="Kedi & köpek maması önerir misin?">🐱 Mama Önerisi</button>
+            <button data-soru="Akvaryum ekipmanı ve balık çeşitleriniz neler?">🐠 Akvaryum</button>
+            <button data-soru="Tavşan ve muhabbet kuşu var mı?">🐇 Canlı Dostlar</button>
+            <button data-soru="Toptan fiyat bilgisi almak istiyorum">📦 Toptan Fiyat</button>
+        </div>
+        <form class="aiGirisForm" id="aiGirisForm">
+            <input type="text" id="aiInput" placeholder="Bir soru yazın..." autocomplete="off" />
+            <button type="submit">Gönder</button>
+        </form>
+    </div>
+
+    <!-- Alttan Kafasını Çıkarıp El Sallayan Tavşan -->
+    <div class="tavsanMaskot" id="tavsanMaskot" title="AI Asistan ile Sohbet Et">
+        <div class="tavsanBalon" id="tavsanBalon">Sorun mu var? Tıkla! 🐾</div>
+        <svg viewBox="0 0 160 150" width="135" height="126" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="58" cy="36" rx="13" ry="32" transform="rotate(-10 58 36)" fill="#ffffff" stroke="#111827" stroke-width="3"/>
+            <ellipse cx="58" cy="38" rx="6" ry="20" transform="rotate(-10 58 38)" fill="#fed7aa"/>
+            <ellipse cx="102" cy="36" rx="13" ry="32" transform="rotate(10 102 36)" fill="#ffffff" stroke="#111827" stroke-width="3"/>
+            <ellipse cx="102" cy="38" rx="6" ry="20" transform="rotate(10 102 38)" fill="#fed7aa"/>
+            <ellipse cx="80" cy="84" rx="42" ry="36" fill="#ffffff" stroke="#111827" stroke-width="3"/>
+            <circle cx="64" cy="80" r="8" fill="#111827"/>
+            <circle cx="66" cy="78" r="2.5" fill="#ffffff"/>
+            <circle cx="96" cy="80" r="8" fill="#111827"/>
+            <circle cx="98" cy="78" r="2.5" fill="#ffffff"/>
+            <ellipse cx="80" cy="92" rx="5" ry="3.5" fill="#fb7185"/>
+            <path d="M73 98 Q80 104 87 98" fill="none" stroke="#111827" stroke-width="2.5" stroke-linecap="round"/>
+            <g id="tavsanPati" style="transform-origin: 122px 115px;">
+                <ellipse cx="128" cy="95" rx="12" ry="18" transform="rotate(22 128 95)" fill="#ffffff" stroke="#111827" stroke-width="3"/>
+                <circle cx="128" cy="91" r="4" fill="#fed7aa"/>
+            </g>
+        </svg>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
