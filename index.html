@@ -10,7 +10,7 @@
   
    <header class="ustMenu">
     <a href="#anasayfa" class="logoAlani">
-      <img src="src/assets/logo.png" alt="Çorlu Ay PETSHOP logo">
+      <img src="public/assets/logo.png" alt="Çorlu Ay PETSHOP logo">
       <span>ÇORLU AY PETSHOP</span>
     </a>
 
@@ -18,7 +18,6 @@
       <a href="#anasayfa">Ana Sayfa</a>
             <a href="#vitrin">Canlı Dostlarımız</a>
             <a href="#dalisAlani">Akvaryum & Ekipmanlar</a>
-            <a href="#mamalar">Kedi & Köpek Mamaları</a>
             <a href="#toptan">Toptan & Perakende Satış</a>
             <a href="#iletisim">İletişim</a>
     </nav>
@@ -117,8 +116,7 @@
             <p>Telefon & WhatsApp: <strong>0538 527 05 22</strong></p>
         </div>
         <div class="haritaKutu">
-            <!-- Google Haritalar'dan alacağın <iframe> kodunu buraya yapıştır -->
-            <div class="haritaYerTutucu">Google Harita Konumu (Paylaş → Haritayı Yerleştir iframe kodunu buraya ekle)</div>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3003.949504358682!2d27.795822676701757!3d41.15745317132987!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14b4e7a5397371ab%3A0xad27902433ffa359!2s%C3%87orlu%20Ay%20Pet%20SHOP!5e0!3m2!1str!2str!4v1796547900167!5m2!1str!2str" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
         </div>
     </section>
 
@@ -156,26 +154,35 @@
     </div>
 
     <!-- Alttan Kafasını Çıkarıp El Sallayan Tavşan -->
-    <div class="tavsanMaskot" id="tavsanMaskot" title="AI Asistan ile Sohbet Et">
-        <div class="tavsanBalon" id="tavsanBalon">Sorun mu var? Tıkla! 🐾</div>
-        <svg viewBox="0 0 160 150" width="135" height="126" xmlns="http://www.w3.org/2000/svg">
+<div class="tavsanMaskot" id="tavsanMaskot" title="AI Asistan ile Sohbet Et">
+    <div class="tavsanBalon" id="tavsanBalon">Merhaba! Yardım edeyim mi? 🐾</div>
+    <svg viewBox="0 0 160 150" width="140" height="130" xmlns="http://www.w3.org/2000/svg">
+        <g id="tavsanKafa" style="transform-origin: 80px 120px;">
+            <!-- Kulaklar -->
             <ellipse cx="58" cy="36" rx="13" ry="32" transform="rotate(-10 58 36)" fill="#ffffff" stroke="#111827" stroke-width="3"/>
             <ellipse cx="58" cy="38" rx="6" ry="20" transform="rotate(-10 58 38)" fill="#fed7aa"/>
             <ellipse cx="102" cy="36" rx="13" ry="32" transform="rotate(10 102 36)" fill="#ffffff" stroke="#111827" stroke-width="3"/>
             <ellipse cx="102" cy="38" rx="6" ry="20" transform="rotate(10 102 38)" fill="#fed7aa"/>
+            <!-- Kafa -->
             <ellipse cx="80" cy="84" rx="42" ry="36" fill="#ffffff" stroke="#111827" stroke-width="3"/>
-            <circle cx="64" cy="80" r="8" fill="#111827"/>
-            <circle cx="66" cy="78" r="2.5" fill="#ffffff"/>
-            <circle cx="96" cy="80" r="8" fill="#111827"/>
-            <circle cx="98" cy="78" r="2.5" fill="#ffffff"/>
+            <!-- Kırpabilen Gözler -->
+            <g id="tavsanGozler" style="transform-origin: 80px 80px;">
+                <circle cx="64" cy="80" r="8" fill="#111827"/>
+                <circle cx="66" cy="78" r="2.5" fill="#ffffff"/>
+                <circle cx="96" cy="80" r="8" fill="#111827"/>
+                <circle cx="98" cy="78" r="2.5" fill="#ffffff"/>
+            </g>
+            <!-- Burun & Gülüş -->
             <ellipse cx="80" cy="92" rx="5" ry="3.5" fill="#fb7185"/>
             <path d="M73 98 Q80 104 87 98" fill="none" stroke="#111827" stroke-width="2.5" stroke-linecap="round"/>
+            <!-- Enerjik El Sallayan Pati -->
             <g id="tavsanPati" style="transform-origin: 122px 115px;">
                 <ellipse cx="128" cy="95" rx="12" ry="18" transform="rotate(22 128 95)" fill="#ffffff" stroke="#111827" stroke-width="3"/>
                 <circle cx="128" cy="91" r="4" fill="#fed7aa"/>
             </g>
-        </svg>
-    </div>
+        </g>
+    </svg>
+</div>
 
     <script type="module" src="/src/main.ts"></script>
   </body>

@@ -15,49 +15,49 @@ interface UrunKarti {
 
 const urunler: UrunKarti[] = [
     // Kedi & Köpek (8)
-    { baslik: 'Premium Kuru Mamalar', etiket: 'Kedi & Köpek', kategori: 'mama', gorsel: 'src/assets/Kedi & Köpek Mamaları + Kedi Kumu 1.jpg' },
-    { baslik: 'Açık Taze Mama Otomatı', etiket: 'Kedi & Köpek', kategori: 'mama', gorsel: 'src/assets/Kedi & Köpek Mamaları + Kedi Kumu 2.jpg' },
-    { baslik: 'Yaş Mama & Konserveler', etiket: 'Kedi & Köpek', kategori: 'mama', gorsel: 'src/assets/Kedi & Köpek Mamaları + Kedi Kumu 3.jpg' },
-    { baslik: 'Ödül Mamaları & Malt', etiket: 'Kedi & Köpek', kategori: 'mama', gorsel: 'src/assets/Kedi & Köpek Mamaları + Kedi Kumu 4.jpg' },
-    { baslik: 'Süper Beyaz Bentonit Kum', etiket: 'Kedi & Köpek', kategori: 'mama', gorsel: 'src/assets/Kedi & Köpek Mamaları + Kedi Kumu 5.jpg' },
-    { baslik: 'Şampuan, Vitamin & Bakım', etiket: 'Kedi & Köpek', kategori: 'mama', gorsel: 'src/assets/Kedi & Köpek Mamaları + Kedi Kumu 6.jpg' },
-    { baslik: '15 KG Çuval & Koli Mamalar', etiket: 'Kedi & Köpek', kategori: 'mama', gorsel: 'src/assets/Kedi & Köpek Mamaları + Kedi Kumu 7.jpg' },
-    { baslik: 'Yavru Kedi & Köpek Özel', etiket: 'Kedi & Köpek', kategori: 'mama', gorsel: 'src/assets/Kedi & Köpek Mamaları + Kedi Kumu 8.jpg' },
+    { baslik: 'Premium Kuru Mamalar', etiket: 'Kedi & Köpek', kategori: 'mama', gorsel: 'public/assets/mama-1.jpg' },
+    { baslik: 'Açık Taze Mama Otomatı', etiket: 'Kedi & Köpek', kategori: 'mama', gorsel: 'public/assets/mama-2.jpg' },
+    { baslik: 'Yaş Mama & Konserveler', etiket: 'Kedi & Köpek', kategori: 'mama', gorsel: 'public/assets/mama-3.jpg' },
+    { baslik: 'Ödül Mamaları & Malt', etiket: 'Kedi & Köpek', kategori: 'mama', gorsel: 'public/assets/mama-4.jpg' },
+    { baslik: 'Süper Beyaz Bentonit Kum', etiket: 'Kedi & Köpek', kategori: 'mama', gorsel: 'public/assets/mama-5.jpg' },
+    { baslik: 'Şampuan, Vitamin & Bakım', etiket: 'Kedi & Köpek', kategori: 'mama', gorsel: 'public/assets/mama-6.jpg' },
+    { baslik: '15 KG Çuval & Koli Mamalar', etiket: 'Kedi & Köpek', kategori: 'mama', gorsel: 'public/assets/mama-7.jpg' },
+    { baslik: 'Yavru Kedi & Köpek Özel', etiket: 'Kedi & Köpek', kategori: 'mama', gorsel: 'public/assets/mama-8.jpg' },
 
     // Akvaryum & Balıklar (8)
-    { baslik: 'Dekorlu Cam Akvaryumlar', etiket: 'Akvaryum', kategori: 'akvaryum', gorsel: 'src/assets/Akvaryum, Balıklar & Ekipmanlar 1.jpg' },
-    { baslik: 'İç Filtre & Hava Motorları', etiket: 'Akvaryum', kategori: 'akvaryum', gorsel: 'src/assets/Akvaryum, Balıklar & Ekipmanlar 2.jpg' },
-    { baslik: 'Balık & Kaplumbağa Yemleri', etiket: 'Akvaryum', kategori: 'akvaryum', gorsel: 'src/assets/Akvaryum, Balıklar & Ekipmanlar 3.jpg' },
-    { baslik: 'Su Düzenleyici & Aktif Karbon', etiket: 'Akvaryum', kategori: 'akvaryum', gorsel: 'src/assets/Akvaryum, Balıklar & Ekipmanlar 4.jpg' },
-    { baslik: 'Melek & Ciklet Balıkları', etiket: 'Akvaryum', kategori: 'akvaryum', gorsel: 'src/assets/Akvaryum, Balıklar & Ekipmanlar 5.jpg' },
-    { baslik: 'Japon & Neon Tetra Balıkları', etiket: 'Akvaryum', kategori: 'akvaryum', gorsel: 'src/assets/Akvaryum, Balıklar & Ekipmanlar 6.jpg' },
-    { baslik: 'Isıtıcı, LED & Dip Süpürgesi', etiket: 'Akvaryum', kategori: 'akvaryum', gorsel: 'src/assets/Akvaryum, Balıklar & Ekipmanlar 7.jpg' },
-    { baslik: 'Mangrow Kökü, Kum & Bitkiler', etiket: 'Akvaryum', kategori: 'akvaryum', gorsel: 'src/assets/Akvaryum, Balıklar & Ekipmanlar 8.jpg' },
+    { baslik: 'Dekorlu Cam Akvaryumlar', etiket: 'Akvaryum', kategori: 'akvaryum', gorsel: 'public/assets/akvaryum-1.jpg' },
+    { baslik: 'İç Filtre & Hava Motorları', etiket: 'Akvaryum', kategori: 'akvaryum', gorsel: 'public/assets/akvaryum-2.jpg' },
+    { baslik: 'Balık & Kaplumbağa Yemleri', etiket: 'Akvaryum', kategori: 'akvaryum', gorsel: 'public/assets/akvaryum-3.jpg' },
+    { baslik: 'Su Düzenleyici & Aktif Karbon', etiket: 'Akvaryum', kategori: 'akvaryum', gorsel: 'public/assets/akvaryum-4.jpg' },
+    { baslik: 'Melek & Ciklet Balıkları', etiket: 'Akvaryum', kategori: 'akvaryum', gorsel: 'public/assets/akvaryum-5.jpg' },
+    { baslik: 'Japon & Neon Tetra Balıkları', etiket: 'Akvaryum', kategori: 'akvaryum', gorsel: 'public/assets/akvaryum-6.jpg' },
+    { baslik: 'Isıtıcı, LED & Dip Süpürgesi', etiket: 'Akvaryum', kategori: 'akvaryum', gorsel: 'public/assets/akvaryum-7.jpg' },
+    { baslik: 'Mangrow Kökü, Kum & Bitkiler', etiket: 'Akvaryum', kategori: 'akvaryum', gorsel: 'public/assets/akvaryum-8.jpg' },
 
     // Canlı Dostlar (7)
-    { baslik: 'Tavşan & Kemirgen Yemleri', etiket: 'Canlı Dostlar', kategori: 'canli', gorsel: 'src/assets/Canlı Dostlar 1.jpg' },
-    { baslik: 'Kuş Yemleri & Dal Darı', etiket: 'Canlı Dostlar', kategori: 'canli', gorsel: 'src/assets/Canlı Dostlar 2.jpg' },
-    { baslik: 'Beyaz Cüce Tavşanlar', etiket: 'Canlı Dostlar', kategori: 'canli', gorsel: 'src/assets/Canlı Dostlar 3.jpg' },
-    { baslik: 'Sevimli Hamsterlar', etiket: 'Canlı Dostlar', kategori: 'canli', gorsel: 'src/assets/Canlı Dostlar 4.jpg' },
-    { baslik: 'Renkli Muhabbet Kuşları', etiket: 'Canlı Dostlar', kategori: 'canli', gorsel: 'src/assets/Canlı Dostlar 5.jpg' },
-    { baslik: 'Sarı Kanarya', etiket: 'Canlı Dostlar', kategori: 'canli', gorsel: 'src/assets/Canlı Dostlar 6.jpg' },
-    { baslik: 'Vitamin & Mineral Bakım Seti', etiket: 'Canlı Dostlar', kategori: 'canli', gorsel: 'src/assets/Canlı Dostlar 7.jpg' },
+    { baslik: 'Tavşan & Kemirgen Yemleri', etiket: 'Canlı Dostlar', kategori: 'canli', gorsel: 'public/assets/canli-1.jpg' },
+    { baslik: 'Kuş Yemleri & Dal Darı', etiket: 'Canlı Dostlar', kategori: 'canli', gorsel: 'public/assets/canli-2.jpg' },
+    { baslik: 'Beyaz Cüce Tavşanlar', etiket: 'Canlı Dostlar', kategori: 'canli', gorsel: 'public/assets/canli-3.jpg' },
+    { baslik: 'Sevimli Hamsterlar', etiket: 'Canlı Dostlar', kategori: 'canli', gorsel: 'public/assets/canli-4.jpg' },
+    { baslik: 'Renkli Muhabbet Kuşları', etiket: 'Canlı Dostlar', kategori: 'canli', gorsel: 'public/assets/canli-5.jpg' },
+    { baslik: 'Sarı Kanarya', etiket: 'Canlı Dostlar', kategori: 'canli', gorsel: 'public/assets/canli-6.jpg' },
+    { baslik: 'Vitamin & Mineral Bakım Seti', etiket: 'Canlı Dostlar', kategori: 'canli', gorsel: 'public/assets/canli-7.jpg' },
 
     // Kafes & Aksesuar (7)
-    { baslik: 'Çok Katlı Kedi Tırmalama', etiket: 'Kafes & Aksesuar', kategori: 'kafes', gorsel: 'src/assets/Kafes, Tırmalama & Aksesuar 1.jpg' },
-    { baslik: 'Kapalı Tuvalet & Taşıma', etiket: 'Kafes & Aksesuar', kategori: 'kafes', gorsel: 'src/assets/Kafes, Tırmalama & Aksesuar 2.jpg' },
-    { baslik: 'Renkli Kuş Kafesleri', etiket: 'Kafes & Aksesuar', kategori: 'kafes', gorsel: 'src/assets/Kafes, Tırmalama & Aksesuar 3.jpg' },
-    { baslik: 'Hamster Kafesi & Çarkı', etiket: 'Kafes & Aksesuar', kategori: 'kafes', gorsel: 'src/assets/Kafes, Tırmalama & Aksesuar 4.jpg' },
-    { baslik: 'Kedi & Köpek Kıyafetleri', etiket: 'Kafes & Aksesuar', kategori: 'kafes', gorsel: 'src/assets/Kafes, Tırmalama & Aksesuar 5.jpg' },
-    { baslik: 'Tasma & Gezdirme Kayışları', etiket: 'Kafes & Aksesuar', kategori: 'kafes', gorsel: 'src/assets/Kafes, Tırmalama & Aksesuar 6.jpg' },
-    { baslik: 'Suluk, Yemlik & Kafes Tülü', etiket: 'Kafes & Aksesuar', kategori: 'kafes', gorsel: 'src/assets/Kafes, Tırmalama & Aksesuar 7.jpg' },
+    { baslik: 'Çok Katlı Kedi Tırmalama', etiket: 'Kafes & Aksesuar', kategori: 'kafes', gorsel: 'public/assets/kafes-1.jpg' },
+    { baslik: 'Kapalı Tuvalet & Taşıma', etiket: 'Kafes & Aksesuar', kategori: 'kafes', gorsel: 'public/assets/kafes-2.jpg' },
+    { baslik: 'Renkli Kuş Kafesleri', etiket: 'Kafes & Aksesuar', kategori: 'kafes', gorsel: 'public/assets/kafes-3.jpg' },
+    { baslik: 'Hamster Kafesi & Çarkı', etiket: 'Kafes & Aksesuar', kategori: 'kafes', gorsel: 'public/assets/kafes-4.jpg' },
+    { baslik: 'Kedi & Köpek Kıyafetleri', etiket: 'Kafes & Aksesuar', kategori: 'kafes', gorsel: 'public/assets/kafes-5.jpg' },
+    { baslik: 'Tasma & Gezdirme Kayışları', etiket: 'Kafes & Aksesuar', kategori: 'kafes', gorsel: 'public/assets/kafes-6.jpg' },
+    { baslik: 'Suluk, Yemlik & Kafes Tülü', etiket: 'Kafes & Aksesuar', kategori: 'kafes', gorsel: 'public/assets/kafes-7.jpg' },
 
     // Toptan & Perakende (5)
-    { baslik: 'Toptan Kedi Kumu Paletleri', etiket: 'Toptan & Perakende', kategori: 'toptan', gorsel: 'src/assets/Toptan & Perakende Satış 1.jpg' },
-    { baslik: 'Toptan Kafes & Akvaryum', etiket: 'Toptan & Perakende', kategori: 'toptan', gorsel: 'src/assets/Toptan & Perakende Satış 2.jpg' },
-    { baslik: 'Toptan Filtre & Kova Yem', etiket: 'Toptan & Perakende', kategori: 'toptan', gorsel: 'src/assets/Toptan & Perakende Satış 3.jpg' },
-    { baslik: 'Perakende Tartılı Mama Satışı', etiket: 'Toptan & Perakende', kategori: 'toptan', gorsel: 'src/assets/Toptan & Perakende Satış 4.jpg' },
-    { baslik: 'Toptan Ödül & Aksesuar', etiket: 'Toptan & Perakende', kategori: 'toptan', gorsel: 'src/assets/Toptan & Perakende Satış 5.jpg' },
+    { baslik: 'Toptan Kedi Kumu Paletleri', etiket: 'Toptan & Perakende', kategori: 'toptan', gorsel: 'public/assets/toptan-1.jpg' },
+    { baslik: 'Toptan Kafes & Akvaryum', etiket: 'Toptan & Perakende', kategori: 'toptan', gorsel: 'public/assets/toptan-2.jpg' },
+    { baslik: 'Toptan Filtre & Kova Yem', etiket: 'Toptan & Perakende', kategori: 'toptan', gorsel: 'public/assets/toptan-3.jpg' },
+    { baslik: 'Perakende Tartılı Mama Satışı', etiket: 'Toptan & Perakende', kategori: 'toptan', gorsel: 'public/assets/toptan-4.jpg' },
+    { baslik: 'Toptan Ödül & Aksesuar', etiket: 'Toptan & Perakende', kategori: 'toptan', gorsel: 'public/assets/toptan-5.jpg' },
 ];
 
 const vitrinAlani = document.getElementById('vitrin') as HTMLElement;
@@ -151,16 +151,36 @@ dalisTl
     .from('#dalisYuva', { y: 90, scale: 0.9, opacity: 0, duration: 0.7 }, 0.3);
 
 // === EL SALLAYAN TAVŞAN & AI SOHBET BOTU ===
-const tavsanTl = gsap.timeline({ delay: 0.6 });
-tavsanTl
-    .to('#tavsanMaskot', { bottom: -12, duration: 0.8, ease: 'back.out(1.7)' })
-    .to('#tavsanBalon', { opacity: 1, y: -4, duration: 0.3 }, '-=0.3')
-    .to('#tavsanPati', { rotation: -22, duration: 0.2, repeat: 5, yoyo: true, ease: 'sine.inOut' });
-
 const aiPencere = document.getElementById('aiSohbetPenceresi') as HTMLElement;
 const aiMesajlar = document.getElementById('aiMesajlar') as HTMLElement;
 const aiForm = document.getElementById('aiGirisForm') as HTMLFormElement;
 const aiInput = document.getElementById('aiInput') as HTMLInputElement;
+
+const tavsanTl = gsap.timeline({ repeat: -1, repeatDelay: 3.5, delay: 0.6 });
+
+tavsanTl
+    .to('#tavsanMaskot', { bottom: -78, duration: 0.45, ease: 'power2.out' })
+    .to('#tavsanGozler', { scaleY: 0.1, duration: 0.08, repeat: 1, yoyo: true })
+    .to('#tavsanMaskot', { bottom: -10, duration: 0.55, ease: 'back.out(2.2)' }, '+=0.15')
+    .to('#tavsanBalon', { opacity: 1, y: -4, duration: 0.25 }, '-=0.25')
+    .to('#tavsanKafa', { rotation: -7, duration: 0.25, repeat: 3, yoyo: true, ease: 'sine.inOut' }, '<')
+    .to('#tavsanPati', { rotation: -28, duration: 0.14, repeat: 7, yoyo: true, ease: 'sine.inOut' }, '<')
+    .to('#tavsanGozler', { scaleY: 0.1, duration: 0.08, repeat: 1, yoyo: true }, '+=0.6')
+    .to('#tavsanBalon', { opacity: 0, y: 6, duration: 0.25 })
+    .to('#tavsanMaskot', { bottom: -92, duration: 0.5, ease: 'back.in(1.6)' });
+
+const tavsanEl = document.getElementById('tavsanMaskot');
+tavsanEl?.addEventListener('mouseenter', () => {
+    tavsanTl.pause();
+    gsap.to('#tavsanMaskot', { bottom: -10, duration: 0.35, ease: 'back.out(1.7)' });
+    gsap.to('#tavsanBalon', { opacity: 1, duration: 0.2 });
+});
+
+tavsanEl?.addEventListener('mouseleave', () => {
+    if (!aiPencere.classList.contains('acik')) {
+        tavsanTl.resume();
+    }
+});
 
 function botCevapUret(soru: string): string {
     const s = soru.toLowerCase();
